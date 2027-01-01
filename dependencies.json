@@ -1,0 +1,57 @@
+{
+  "LLVM-20.1.8-win64.exe": {
+    "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.8/LLVM-20.1.8-win64.exe",
+    "sha256": "3197846a2b19063687dd56e93e34cd941e3548d907f23a6131571321bdf9fe7b",
+    "bytes": 385658654
+  },
+  "cmake-3.31.8-windows-x86_64.zip": {
+    "url": "https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8-windows-x86_64.zip",
+    "sha256": "81aa9964dbabd71fe02e7ec50472fd3ad56138c49944515ece9001efbff8d719",
+    "bytes": 46709267
+  },
+  "ninja-win.zip": {
+    "url": "https://github.com/ninja-build/ninja/releases/download/v1.13.1/ninja-win.zip",
+    "sha256": "26a40fa8595694dec2fad4911e62d29e10525d2133c9a4230b66397774ae25bf",
+    "bytes": 289808
+  },
+  "dxc_2025_07_14.zip": {
+    "url": "https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.8.2505.1/dxc_2025_07_14.zip",
+    "sha256": "9ad895a6b039e3a8f8c22a1009f866800b840a74b50db9218d13319e215ea8a4",
+    "bytes": 26505604
+  },
+  "sdl.zip": {
+    "url": "https://codeload.github.com/libsdl-org/SDL/zip/fa2c02bb6e21974a89ea9824bc53c9932abe5f9c",
+    "commit": "fa2c02bb6e21974a89ea9824bc53c9932abe5f9c",
+    "sha256": "ab7a774d41332dc73e6cad6ed9cb14b91cb1de76497dca116be7080f069a703a"
+  },
+  "imgui.zip": {
+    "url": "https://codeload.github.com/ocornut/imgui/zip/8199457a7d9e453f8d3d9cadc14683fb54a858b5",
+    "commit": "8199457a7d9e453f8d3d9cadc14683fb54a858b5",
+    "sha256": "db9b6b31042df162698cbd8c83e6696e75eda9ccef365cf55e94dce675c50a67"
+  },
+  "vulkan.zip": {
+    "url": "https://codeload.github.com/KhronosGroup/Vulkan-Headers/zip/d4a196d8c84e032d27f999adcea3075517c1c97f",
+    "commit": "d4a196d8c84e032d27f999adcea3075517c1c97f",
+    "sha256": "16cb444ffd75dffff7d69310d5a744b2b76abd76f6624170758d0725d564fd07"
+  },
+  "XboxXBERecomp.zip": {
+    "url": "https://codeload.github.com/TGP482/XboxXBERecomp/zip/204eb0e02e99018d4a39db755a5727871dfe2280",
+    "commit": "204eb0e02e99018d4a39db755a5727871dfe2280",
+    "sha256": "a3baffcfd68547fa4483f93b016d81c626fd16479cf59b3cd4861960dc346195"
+  },
+  "zydis.zip": {
+    "url": "https://codeload.github.com/zyantific/zydis/zip/a2278f1d254e492f6a6b39f6cb5d1f5d515659dc",
+    "commit": "a2278f1d254e492f6a6b39f6cb5d1f5d515659dc",
+    "sha256": "8e4a93bfb31cfcc6334510a524505ddbe62b9a502886847b819e701b8d6d4b02"
+  },
+  "zycore.zip": {
+    "url": "https://codeload.github.com/zyantific/zycore-c/zip/0b2432ced0884fd152b471d97ecf0258ff4d859f",
+    "commit": "0b2432ced0884fd152b471d97ecf0258ff4d859f",
+    "sha256": "5a3fa3cfe9631ec6aedde911121e2e27f192ec66660b703e354eafa736e4b9a5"
+  },
+  "tomlplusplus.zip": {
+    "url": "https://codeload.github.com/marzer/tomlplusplus/zip/30172438cee64926dc41fdd9c11fb3ba5b2ba9de",
+    "commit": "30172438cee64926dc41fdd9c11fb3ba5b2ba9de",
+    "sha256": "0badb114fa26325320cfbcce28b5953f85942d2a0bb1e4fdd99197497afd2ed5"
+  }
+}

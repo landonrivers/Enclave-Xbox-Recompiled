@@ -1,0 +1,18 @@
+Enclave Xbox Recompiled
+
+You'll need your complete North American Xbox game folder (NTSC) on this PC.
+If you're still looking inside the ZIP, right-click the ZIP and choose Extract All.
+
+1. Double-click Prepare.exe.
+2. Choose Default.xbe in your Xbox game folder, next to the sbz1 folder.
+   Setup checks your files automatically and leaves the originals alone.
+3. Open the new Play folder and double-click Enclave.exe.
+   The first time, wait for the game to get ready and click Start.
+
+Next time, just open Enclave.exe in the Play folder.
+
+Windows may show the names as Prepare, Default and Enclave.
+Press F10 for controls and display settings. Press F9 for the console.
+
+Need help? Ask Landon in the Enclave Discord.
+https://discord.gg/PP5f3F5QNf

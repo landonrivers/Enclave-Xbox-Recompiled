@@ -1,0 +1,30 @@
+# Only project source, build instructions, tests and license notices belong here.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/LICENSE
+!/BUILD.md
+!/RELEASE.md
+!/dependencies.json
+!/build.py
+!/package.py
+!/check.py
+!/compiler/
+!/compiler/sdk.patch
+!/compiler/hook_plan.inc
+!/compiler/menu_hooks.cpp
+!/compiler/menu_hooks.h
+!/compiler/seh3.h
+!/src/
+!/src/*.h
+!/src/common/
+!/src/common/game_info.cpp
+!/installer/
+!/installer/Prepare.cs
+!/installer/START HERE.txt
+!/licenses/
+!/licenses/XboxXBERecomp.txt
+!/tests/
+!/tests/*.cpp
+!/tests/*.py
