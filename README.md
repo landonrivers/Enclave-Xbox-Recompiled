@@ -1,3 +1,4 @@
+![Enclave Xbox Recompiled](enclave-banner.png)
 # Enclave Xbox Recompiled
 
 Play the **original 2002 Xbox release of Enclave** natively on Windows. Your extracted Xbox disc (default.xbe) supplies the worlds, characters, textures, sound and gameplay logic. You don't need the PC edition.

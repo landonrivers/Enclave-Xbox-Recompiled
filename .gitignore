@@ -28,3 +28,5 @@
 !/tests/
 !/tests/*.cpp
 !/tests/*.py
+!/controls-comparison.png
+!/enclave-banner.png
